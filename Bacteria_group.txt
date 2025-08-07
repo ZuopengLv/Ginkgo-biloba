@@ -1,0 +1,13 @@
+OTUID	group
+A01	Leaf
+A02	Leaf
+A03	Leaf
+A04	Leaf
+A05	Stem
+A06	Stem
+A07	Stem
+A08	Stem
+A09	Root
+A10	Root
+A11	Root
+A12	Root

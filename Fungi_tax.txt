@@ -1,0 +1,337 @@
+OTUID	Kingdom	Phylum	Class	Order	Family	Genus	Species
+OTU532	k__Fungi	 p__Ascomycota					
+OTU1522	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU1715	k__Fungi						
+OTU2031	k__Fungi	 p__Ascomycota	 c__Leotiomycetes	 o__Helotiales	 f__Incertae sedis	 g__Tetracladium	 s__Tetracladium maxilliforme
+OTU2032	k__Fungi	 p__Ascomycota					
+OTU2179	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Plectosphaerellaceae		
+OTU2180	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Incertae sedis	 g__Toxicocladosporium	
+OTU2462	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes	 o__Glomerales	 f__Glomeraceae	 g__Rhizophagus	
+OTU2706	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU2806	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Microcera	
+OTU3028	k__Fungi	 p__Basidiomycota	 c__Tremellomycetes	 o__Cystofilobasidiales	 f__Cystofilobasidiaceae	 g__Guehomyces	 s__Guehomyces pullulans
+OTU3194	k__Fungi						
+OTU3398	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU3624	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Amphisphaeriaceae	 g__Pestalotiopsis	 s__Pestalotiopsis adusta
+OTU3776	k__Protista	 p__Cercozoa	 c__unidentified	 o__unidentified	 f__unidentified	 g__unidentified	 s__Cercozoa sp
+OTU3973	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Amphisphaeriaceae		
+OTU4055	k__Fungi	 p__Ascomycota					
+OTU4402	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Lasiosphaeriaceae	 g__Podospora	 s__Podospora communis
+OTU4498	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Microascales	 f__Halosphaeriaceae	 g__unidentified	 s__Halosphaeriaceae sp
+OTU4548	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Hypocreaceae	 g__Trichoderma	
+OTU4799	k__Fungi						
+OTU5611	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Catenulostroma	 s__Catenulostroma hermanusense
+OTU5900	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Microascales	 f__Microascaceae	 g__unidentified	 s__Microascaceae sp
+OTU6173	k__Fungi						
+OTU6312	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Amphisphaeriaceae		
+OTU6480	k__Fungi						
+OTU6740	k__Fungi	 p__Ascomycota					
+OTU7666	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia fraseriae
+OTU7809	k__Fungi	 p__Ascomycota					
+OTU8230	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Acremonium	 s__Acremonium pilosum
+OTU8340	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU8670	k__Fungi	 p__Ascomycota					
+OTU8808	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU9013	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Agaricales			
+OTU9015	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Pleosporales	 f__Incertae sedis		
+OTU9124	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Cordycipitaceae	 g__Torrubiella	 s__Torrubiella sp
+OTU9400	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis		
+OTU9482	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales			
+OTU10307	k__Fungi						
+OTU11307	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	
+OTU11341	k__Fungi						
+OTU11630	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Amphisphaeriaceae	 g__Bartalinia	 s__Bartalinia robillardoides
+OTU11826	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Ophiocordycipitaceae	 g__Ophiocordyceps	 s__Ophiocordyceps sinensis
+OTU12077	k__Fungi	 p__Basidiomycota	 c__Ustilaginomycetes	 o__Ustilaginales	 f__Incertae sedis	 g__Farysizyma	 s__Farysizyma itapuensis
+OTU12873	k__Fungi						
+OTU13844	k__Fungi						
+OTU14271	k__Fungi	 p__Ascomycota					
+OTU14475	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales			
+OTU14546	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Chaetomiaceae		
+OTU15364	k__Fungi	 p__Ascomycota					
+OTU15410	k__Fungi						
+OTU15466	k__Fungi						
+OTU16188	k__Fungi	 p__Ascomycota					
+OTU16192	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	
+OTU16195	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Incertae sedis	 f__Myxotrichaceae	 g__Oidiodendron	 s__Oidiodendron truncatum
+OTU17188	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Pleosporales	 f__Phaeosphaeriaceae		
+OTU17429	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU17603	k__Fungi	 p__Basidiomycota	 c__Ustilaginomycetes	 o__Ustilaginales	 f__Incertae sedis	 g__Farysizyma	 s__Farysizyma itapuensis
+OTU17744	k__Fungi						
+OTU17804	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU17927	k__Fungi						
+OTU17963	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Chaetosphaeriales	 f__Chaetosphaeriaceae	 g__Chaetosphaeria	 s__Chaetosphaeria sp
+OTU18548	k__Fungi	 p__Ascomycota	 c__Orbiliomycetes	 o__Orbiliales	 f__Orbiliaceae	 g__Arthrobotrys	
+OTU18560	k__Fungi						
+OTU18858	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Microascales	 f__unidentified	 g__unidentified	 s__Microascales sp
+OTU18938	k__Fungi	 p__Basidiomycota	 c__Tremellomycetes	 o__Tremellales	 f__Incertae sedis	 g__Cryptococcus	 s__Cryptococcus aerius
+OTU19074	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes	 o__Glomerales	 f__Glomeraceae	 g__Septoglomus	
+OTU19667	k__Fungi	 p__Chytridiomycota	 c__Chytridiomycetes	 o__unidentified	 f__unidentified	 g__unidentified	 s__Chytridiomycetes sp
+OTU19717	k__Fungi						
+OTU19719	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Incertae sedis	 f__Incertae sedis	 g__Meira	 s__Meira argovae
+OTU20087	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	 s__Mortierella parvispora
+OTU20217	k__Fungi	 p__Ascomycota	 c__Sordariomycetes				
+OTU20232	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Cantharellales	 f__Ceratobasidiaceae	 g__Ceratobasidium	 s__Ceratobasidium sp
+OTU20239	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	
+OTU20240	k__Fungi						
+OTU20701	k__Fungi	 p__Ascomycota	 c__Pezizomycetes	 o__Pezizales	 f__Ascobolaceae	 g__unidentified	 s__Ascobolaceae sp
+OTU20787	k__Fungi	 p__Ascomycota					
+OTU21182	k__Fungi						
+OTU21632	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Fusarium	 s__Fusarium acutatum
+OTU21698	k__Fungi	 p__Basidiomycota	 c__Agaricostilbomycetes	 o__Agaricostilbales	 f__Agaricostilbaceae	 g__Bensingtonia	 s__Bensingtonia pseudonaganoensis
+OTU21769	k__Fungi	 p__Ascomycota	 c__Sordariomycetes				
+OTU21849	k__Fungi	 p__Ascomycota					
+OTU22022	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Chaetomiaceae		
+OTU22260	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes	 o__Glomerales	 f__Glomeraceae	 g__Funneliformis	
+OTU22326	k__Fungi	 p__Ascomycota	 c__Incertae sedis	 o__Incertae sedis	 f__Incertae sedis	 g__Staphylotrichum	 s__Staphylotrichum sp Amy_4
+OTU22739	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia fraseriae
+OTU22984	k__Fungi	 p__Basidiomycota	 c__Cystobasidiomycetes	 o__Erythrobasidiales	 f__Incertae sedis	 g__Erythrobasidium	 s__Erythrobasidium hasegawianum
+OTU23126	k__Fungi	 p__Ascomycota					
+OTU23845	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Incertae sedis	 f__Incertae sedis	 g__Tilletiopsis	 s__Tilletiopsis pallescens
+OTU23974	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	
+OTU24092	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	 s__Exobasidium gracile
+OTU24114	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia fraseriae
+OTU24314	k__Fungi						
+OTU24425	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Myrothecium	
+OTU24677	k__Fungi	 p__Ascomycota					
+OTU24813	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Togniniaceae	 g__Phaeoacremonium	 s__Phaeoacremonium hungaricum
+OTU25949	k__Fungi	 p__Chytridiomycota	 c__Chytridiomycetes	 o__Rhizophlyctidales	 f__Rhizophlyctidaceae	 g__Rhizophlyctis	 s__Rhizophlyctis rosea
+OTU26618	k__Fungi						
+OTU26897	k__Fungi						
+OTU27163	k__Fungi						
+OTU27935	k__Fungi	 p__Ascomycota					
+OTU28168	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Hyponectriaceae	 g__unidentified	 s__Hyponectriaceae sp
+OTU28248	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae	 g__Phomopsis	 s__Phomopsis sp 8 JVN_2004
+OTU28607	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes	 o__Chaetothyriales	 f__Herpotrichiellaceae		
+OTU28669	k__Fungi						
+OTU28930	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Gibberella	 s__Gibberella zeae
+OTU28985	k__Fungi						
+OTU29075	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Clavicipitaceae	 g__Metarhizium	 s__Metarhizium pinghaense
+OTU29363	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU29567	k__Fungi						
+OTU29681	k__Fungi						
+OTU30217	k__Fungi	 p__Ascomycota					
+OTU30601	k__Fungi						
+OTU30779	k__Fungi						
+OTU30804	k__Fungi	 p__Ascomycota					
+OTU31055	k__Fungi	 p__Ascomycota					
+OTU31343	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Annulatascaceae	 g__Conlarium	 s__Conlarium duplumascospora
+OTU32517	k__Fungi						
+OTU32881	k__Fungi	 p__Ascomycota					
+OTU33065	k__Fungi	 p__Ascomycota					
+OTU33071	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU33072	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	 s__Mortierella amoeboidea
+OTU33419	k__Fungi	 p__Ascomycota					
+OTU33895	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Cordycipitaceae		
+OTU35017	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes				
+OTU35022	k__Fungi						
+OTU35294	k__Fungi						
+OTU35299	k__Fungi						
+OTU35400	k__Fungi						
+OTU35478	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Incertae sedis	 f__Incertae sedis	 g__Tilletiopsis	 s__Tilletiopsis pallescens
+OTU35951	k__Fungi						
+OTU36192	k__Fungi						
+OTU36467	k__Fungi	 p__Basidiomycota	 c__Incertae sedis	 o__Malasseziales	 f__Incertae sedis	 g__Malassezia	 s__Malassezia restricta
+OTU37704	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Agaricales	 f__Entolomataceae	 g__Entoloma	
+OTU38112	k__Fungi	 p__Basidiomycota	 c__Tremellomycetes	 o__Cystofilobasidiales	 f__Cystofilobasidiaceae	 g__Cystofilobasidium	 s__Cystofilobasidium capitatum
+OTU38991	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Trichosphaeriales	 f__Incertae sedis	 g__unidentified	 s__Trichosphaeriales sp
+OTU38992	k__Fungi						
+OTU39147	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Microascales	 f__Halosphaeriaceae	 g__unidentified	 s__Halosphaeriaceae sp
+OTU39766	k__Fungi	 p__Ascomycota					
+OTU39983	k__Fungi	 p__Basidiomycota	 c__Incertae sedis	 o__Malasseziales	 f__Incertae sedis	 g__Malassezia	 s__Malassezia restricta
+OTU40212	k__Fungi						
+OTU40242	k__Fungi						
+OTU40410	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Trichosphaeriales	 f__Incertae sedis		
+OTU40700	k__Fungi	 p__Ascomycota					
+OTU40709	k__Fungi						
+OTU41326	k__Fungi	 p__Ascomycota					
+OTU42145	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU42146	k__Fungi						
+OTU43329	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes	 o__Eurotiales	 f__Trichocomaceae	 g__Penicillium	
+OTU43678	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	 s__Exobasidium reticulatum
+OTU44352	k__Fungi	 p__Ascomycota					
+OTU44536	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Chaetomiaceae	 g__Chaetomium	
+OTU44820	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Trichosphaeriales	 f__Incertae sedis		
+OTU45337	k__Fungi						
+OTU46796	k__Fungi						
+OTU46810	k__Fungi	 p__Ascomycota					
+OTU48635	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Volutella	 s__Volutella sp SJ_2014
+OTU49500	k__Fungi						
+OTU49594	k__Fungi	 p__Ascomycota					
+OTU49863	k__Fungi						
+OTU50244	k__Fungi						
+OTU50613	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__unidentified	 f__unidentified	 g__unidentified	 s__Exobasidiomycetes sp
+OTU50840	k__Fungi						
+OTU50841	k__Fungi						
+OTU51050	k__Fungi	 p__Ascomycota					
+OTU51053	k__Fungi	 p__Ascomycota					
+OTU51065	k__Fungi	 p__Ascomycota					
+OTU51180	k__Fungi						
+OTU51274	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Agaricales	 f__Agaricaceae		
+OTU51596	k__Fungi	 p__Ascomycota					
+OTU52024	k__Fungi						
+OTU52173	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	 s__Exobasidium reticulatum
+OTU52176	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Cordycipitaceae		
+OTU52215	k__Fungi	 p__Chytridiomycota	 c__Chytridiomycetes	 o__Rhizophlyctidales	 f__Rhizophlyctidaceae	 g__Rhizophlyctis	 s__Rhizophlyctis rosea
+OTU52221	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae		
+OTU52503	k__Fungi						
+OTU52835	k__Fungi	 p__Ascomycota					
+OTU53018	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia sp
+OTU53170	k__Fungi						
+OTU53256	k__Fungi						
+OTU53261	k__Fungi						
+OTU53413	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Incertae sedis	 f__Incertae sedis	 g__Acaromyces	 s__Acaromyces ingoldii
+OTU53509	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Acremonium	 s__Acremonium sp CBS 115996
+OTU53515	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Mycosphaerellaceae	 g__Pseudocercospora	 s__Pseudocercospora corylopsidis
+OTU53548	k__Fungi	 p__Basidiomycota	 c__Tremellomycetes	 o__Tremellales	 f__Incertae sedis	 g__Cryptococcus	
+OTU53586	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia fraseriae
+OTU54100	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes	 o__Glomerales	 f__Glomeraceae	 g__Glomus	 s__Glomus indicum
+OTU54271	k__Fungi						
+OTU54281	k__Fungi	 p__Glomeromycota	 c__Glomeromycetes	 o__Glomerales	 f__Glomeraceae	 g__Glomus	 s__Glomus sp 63
+OTU54676	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU55174	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Gibberella	
+OTU55518	k__Fungi	 p__Ascomycota					
+OTU55700	k__Fungi						
+OTU55894	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU56327	k__Fungi	 p__Ascomycota					
+OTU56449	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU56461	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Acremonium	 s__Acremonium alternatum
+OTU56758	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Magnaporthaceae	 g__unidentified	 s__Magnaporthaceae sp
+OTU56786	k__Fungi						
+OTU57124	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae		
+OTU57908	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Bionectriaceae		
+OTU57973	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Trichosphaeriales	 f__Incertae sedis		
+OTU58333	k__Fungi						
+OTU58470	k__Fungi	 p__Ascomycota	 c__Leotiomycetes	 o__Helotiales	 f__Hyaloscyphaceae	 g__Mycoarthris	 s__Mycoarthris corallina
+OTU58589	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Incertae sedis	 g__Myrmecridium	
+OTU59057	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Trichosphaeriales	 f__Incertae sedis		
+OTU59058	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae		
+OTU59100	k__Fungi	 p__Basidiomycota	 c__Ustilaginomycetes	 o__Ustilaginales	 f__Incertae sedis	 g__Farysizyma	 s__Farysizyma itapuensis
+OTU59244	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Glomerellaceae		
+OTU59335	k__Fungi	 p__Basidiomycota	 c__Microbotryomycetes	 o__Leucosporidiales	 f__Leucosporidiaceae	 g__Leucosporidiella	 s__Leucosporidiella yakutica
+OTU59500	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Fusarium	 s__Fusarium sp IBL 03157
+OTU59858	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Microascales	 f__Microascaceae	 g__Scopulariopsis	 s__Scopulariopsis sp A_4_1
+OTU60082	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Dothideales	 f__Dothioraceae	 g__Aureobasidium	
+OTU60105	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Teratosphaeriaceae	 g__Devriesia	 s__Devriesia sp
+OTU60157	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Hypocreaceae	 g__Trichoderma	
+OTU60236	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Mycosphaerellaceae	 g__Mycosphaerella	 s__Mycosphaerella sp AA_2012
+OTU60243	k__Fungi						
+OTU60329	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU60466	k__Protista	 p__Cercozoa	 c__unidentified	 o__unidentified	 f__unidentified	 g__unidentified	 s__Cercozoa sp
+OTU60750	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Ophiocordycipitaceae	 g__Purpureocillium	 s__Purpureocillium lilacinum
+OTU61078	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes	 o__Eurotiales	 f__Trichocomaceae	 g__Talaromyces	
+OTU61548	k__Fungi	 p__Ascomycota					
+OTU61557	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Cordycipitaceae	 g__Engyodontium	 s__Engyodontium album
+OTU61746	k__Fungi						
+OTU61982	k__Fungi						
+OTU62091	k__Fungi	 p__Basidiomycota	 c__Ustilaginomycetes	 o__Ustilaginales	 f__Incertae sedis	 g__Farysizyma	 s__Farysizyma setubalensis
+OTU62858	k__Fungi						
+OTU62909	k__Fungi						
+OTU63093	k__Fungi						
+OTU63740	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Glomerellaceae	 g__Colletotrichum	
+OTU63816	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales	 f__Amphisphaeriaceae	 g__Pestalotiopsis	 s__Pestalotiopsis rhododendri
+OTU64323	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Ilyonectria	
+OTU64335	k__Fungi	 p__Ascomycota					
+OTU64415	k__Fungi	 p__Ascomycota					
+OTU64603	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU64748	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Lasiosphaeriaceae	 g__unidentified	 s__Lasiosphaeriaceae sp
+OTU64749	k__Fungi						
+OTU64901	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Chaetomiaceae	 g__Humicola	
+OTU64954	k__Fungi						
+OTU64966	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae		
+OTU65181	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Bionectriaceae		
+OTU65332	k__Fungi	 p__Ascomycota					
+OTU65553	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU65695	k__Fungi	 p__Ascomycota					
+OTU65703	k__Fungi	 p__Ascomycota					
+OTU65704	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis		
+OTU65841	k__Fungi	 p__Ascomycota	 c__Sordariomycetes				
+OTU66135	k__Fungi						
+OTU66136	k__Fungi						
+OTU66393	k__Fungi						
+OTU66880	k__Fungi						
+OTU67357	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales			
+OTU67359	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU67362	k__Fungi	 p__Ascomycota					
+OTU67601	k__Fungi						
+OTU68213	k__Fungi	 p__Ascomycota					
+OTU68400	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Incertae sedis	 f__Pseudeurotiaceae	 g__Pseudeurotium	
+OTU69315	k__Fungi						
+OTU69856	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU70339	k__Fungi						
+OTU70599	k__Fungi						
+OTU70686	k__Fungi	 p__Ascomycota					
+OTU70827	k__Fungi	 p__Ascomycota					
+OTU70916	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae	 g__Diaporthe	
+OTU70917	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales			
+OTU71068	k__Fungi	 p__Ascomycota	 c__Sordariomycetes				
+OTU71117	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Mycosphaerellaceae		
+OTU71491	k__Fungi						
+OTU71494	k__Fungi	 p__Ascomycota					
+OTU71497	k__Fungi						
+OTU71881	k__Fungi	 p__Ascomycota					
+OTU72677	k__Fungi	 p__Ascomycota					
+OTU72822	k__Fungi	 p__Ascomycota					
+OTU73203	k__Fungi	 p__Ascomycota					
+OTU73350	k__Fungi	 p__Ascomycota					
+OTU73624	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes				
+OTU73835	k__Fungi	 p__Ascomycota					
+OTU73858	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Mycosphaerellaceae		
+OTU74270	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes	 o__Chaetothyriales	 f__Incertae sedis	 g__Strelitziana	 s__Strelitziana albiziae
+OTU75690	k__Fungi	 p__Ascomycota					
+OTU75807	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Pleosporales	 f__Incertae sedis		
+OTU76119	k__Fungi						
+OTU76313	k__Fungi						
+OTU76353	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis	 g__Ilyonectria	 s__Ilyonectria liriodendri
+OTU76796	k__Fungi	 p__Ascomycota					
+OTU77577	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU78539	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Volutella	 s__Volutella consors
+OTU78669	k__Fungi	 p__Ascomycota	 c__Eurotiomycetes	 o__Eurotiales	 f__Trichocomaceae	 g__Talaromyces	
+OTU79112	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	 s__Exobasidium sp
+OTU79811	k__Fungi	 p__Ascomycota					
+OTU79983	k__Fungi	 p__Ascomycota					
+OTU80212	k__Fungi	 p__Ascomycota					
+OTU80274	k__Fungi	 p__Basidiomycota	 c__Tremellomycetes				
+OTU80475	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Bionectriaceae	 g__Stephanonectria	 s__Stephanonectria sp
+OTU80975	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales			
+OTU81391	k__Fungi						
+OTU81487	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Capnodiales	 f__Davidiellaceae	 g__Cladosporium	 s__Cladosporium ramotenellum
+OTU82751	k__Fungi						
+OTU83146	k__Fungi						
+OTU83772	k__Fungi	 p__Ascomycota					
+OTU83919	k__Fungi	 p__Ascomycota					
+OTU84085	k__Fungi	 p__Ascomycota	 c__Pezizomycetes	 o__Pezizales	 f__Pezizaceae	 g__Peziza	 s__Peziza subcitrina
+OTU84370	k__Fungi	 p__Ascomycota	 c__Leotiomycetes	 o__Helotiales	 f__Incertae sedis	 g__Scytalidium	 s__Scytalidium circinatum
+OTU86018	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae	 g__Fusarium	
+OTU86195	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales			
+OTU86491	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales	 f__Sordariaceae	 g__Neurospora	 s__Neurospora terricola
+OTU86691	k__Fungi	 p__Ascomycota					
+OTU86736	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Sordariales			
+OTU86772	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Cordycipitaceae	 g__Simplicillium	 s__Simplicillium aogashimaense
+OTU87576	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Nectriaceae		
+OTU88234	k__Fungi						
+OTU88249	k__Fungi	 p__Ascomycota	 c__Sordariomycetes				
+OTU88362	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Ophiocordycipitaceae	 g__Elaphocordyceps	 s__Elaphocordyceps sp 20124794d
+OTU88467	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Glomerellaceae	 g__Colletotrichum	
+OTU88578	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Cantharellales	 f__Ceratobasidiaceae		
+OTU88800	k__Fungi						
+OTU89007	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Incertae sedis		
+OTU89239	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU89351	k__Fungi	 p__Ascomycota					
+OTU89460	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Xylariales			
+OTU89850	k__Fungi	 p__Ascomycota	 c__Dothideomycetes	 o__Pleosporales	 f__Pleosporaceae	 g__Alternaria	
+OTU90150	k__Fungi	 p__Zygomycota	 c__Incertae sedis	 o__Mortierellales	 f__Mortierellaceae	 g__Mortierella	 s__Mortierella elongata
+OTU90850	k__Fungi	 p__Ascomycota					
+OTU91176	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Diaporthales	 f__Diaporthaceae	 g__Diaporthe	
+OTU91186	k__Fungi						
+OTU91563	k__Fungi	 p__Ascomycota	 c__Incertae sedis	 o__Incertae sedis	 f__Incertae sedis	 g__Campylospora	 s__Campylospora parvula
+OTU91802	k__Fungi						
+OTU92851	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales	 f__Exobasidiaceae	 g__Exobasidium	 s__Exobasidium reticulatum
+OTU92864	k__Fungi	 p__Basidiomycota	 c__Exobasidiomycetes	 o__Exobasidiales			
+OTU94115	k__Fungi						
+OTU94660	k__Fungi						
+OTU94679	k__Fungi	 p__Ascomycota					
+OTU94770	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Incertae sedis	 f__Magnaporthaceae	 g__Pyricularia	
+OTU94972	k__Fungi						
+OTU95089	k__Fungi	 p__Ascomycota	 c__Sordariomycetes	 o__Hypocreales	 f__Bionectriaceae	 g__Clonostachys	 s__Clonostachys rosea f. catenulata
+OTU95597	k__Fungi	 p__Basidiomycota	 c__Agaricomycetes	 o__Agaricales	 f__Entolomataceae	 g__Entoloma	
